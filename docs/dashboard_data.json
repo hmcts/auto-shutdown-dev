@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:04:58.277Z",
+  "last_updated": "2026-12-08T06:03:16.680Z",
   "total_issues": 50,
   "data": [
     {
@@ -157,7 +157,7 @@
       "change_jira_id": "HDPI-9545",
       "stay_on_late": "",
       "body": "### Change or Jira reference\n\nHDPI-9545\n\n### Justification for exclusion?\n\nContinue PCS deployments and PR builds this evening, including work on https://github.com/hmcts/pcs-api/pull/3349. PTL is needed for Jenkins, Preview / Dev for PR builds and AAT / Staging for deployment checks. Please skip the 8pm shutdown tonight and allow the normal 11pm shutdown.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n01-12-2026\n\n### Skip shutdown end date\n\n01-12-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n02-12-2026\n",
-      "cost": null
+      "cost": "£398.08"
     },
     {
       "id": 1599,
