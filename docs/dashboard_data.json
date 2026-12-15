@@ -1,7 +1,73 @@
 {
-  "last_updated": "2026-12-14T06:05:42.225Z",
+  "last_updated": "2026-12-15T06:03:46.025Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1619,
+      "title": "CFT AAT, Preview and Jenkins: skip 8pm shutdown until 11pm on 14 December",
+      "status": "auto-approved",
+      "created_at": "2026-12-14T18:05:42.000Z",
+      "updated_at": "2026-12-14T18:06:46.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1619",
+      "user": "banderous",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "PCS (Possession Claims Service)",
+      "environment": "AAT / Staging, Preview / Dev, PTL",
+      "start_date": "2026-12-14T00:00:00.000Z",
+      "end_date": "2026-12-14T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "Not provided",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nNot provided\n\n### Justification for exclusion?\n\nAAT / Staging, Preview / Dev and PTL (Jenkins) are needed for evening work on 14 December. Please skip the 8pm shutdown and allow the normal 11pm shutdown.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS (Possession Claims Service)\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n14-12-2026\n\n### Skip shutdown end date\n\n14-12-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n15-12-2026\n\n",
+      "cost": "£319.13"
+    },
+    {
+      "id": 1618,
+      "title": "Task Management API DB upgrade",
+      "status": "auto-approved",
+      "created_at": "2026-12-14T16:46:04.000Z",
+      "updated_at": "2026-12-14T16:46:57.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1618",
+      "user": "MartinYSpasov",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "Task Management",
+      "environment": "AAT / Staging, Preview / Dev",
+      "start_date": "2026-12-15T00:00:00.000Z",
+      "end_date": null,
+      "justification": "for exclusion?",
+      "change_jira_id": "https://hmcts.haloitsm.com/tickets?area=3&mainview=myviews&viewid=2&selid=1&sellevel=1&selparentid=All%20My%20Lists&id=260717",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nhttps://hmcts.haloitsm.com/tickets?area=3&mainview=myviews&viewid=2&selid=1&sellevel=1&selparentid=All%20My%20Lists&id=260717\n\n### Justification for exclusion?\n\nUpgrade DB outside working hours via CI/CD\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nTask Management \n\n### Environment\n\nAAT / Staging, Preview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n15/12/2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n16/12/2026",
+      "cost": "£305.34"
+    },
+    {
+      "id": 1617,
+      "title": "Skip shutdown as Probate has Migration to run and also a CI/CD changes on PROD",
+      "status": "auto-approved",
+      "created_at": "2026-12-14T12:43:08.000Z",
+      "updated_at": "2026-12-14T12:43:54.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1617",
+      "user": "udaydenduluri23",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "CFT",
+      "team_name": "Probate",
+      "environment": "Preview / Dev, AAT / Staging, PTL",
+      "start_date": "2026-12-14T00:00:00.000Z",
+      "end_date": "2026-12-14T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "CHG-0256655",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nCHG-0256655\n\n### Justification for exclusion?\n\nOOH Data Migration Release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nProbate\n\n### Environment\n\nPreview / Dev, AAT / Staging, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n14-12-2026\n\n### Skip shutdown end date\n\n14-12-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n15-12-2026",
+      "cost": "£323.33"
+    },
     {
       "id": 1616,
       "title": "CFT AAT, Preview and Jenkins: skip 8pm shutdown until 11pm on 11 December",
@@ -1050,72 +1116,6 @@
       "stay_on_late": "",
       "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/DFR-5042\n\n### Justification for exclusion?\n\nTo run pipelines for the FR Global Search release\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nFinancial Remedy\n\n### Environment\n\nPreview / Dev, AAT / Staging, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n28-10-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n30-10-2026",
       "cost": "£457.05"
-    },
-    {
-      "id": 1558,
-      "title": "Auto shutdown exemption request: PCS builds (AAT, Preview, PTL) 21 Oct",
-      "status": "pending",
-      "created_at": "2026-10-21T19:21:17.000Z",
-      "updated_at": "2026-10-21T21:53:48.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1558",
-      "user": "banderous",
-      "labels": [
-        "Processing"
-      ],
-      "business_area": "CFT",
-      "team_name": "PCS",
-      "environment": "AAT / Staging, Preview / Dev, PTL",
-      "start_date": "2026-10-21T00:00:00.000Z",
-      "end_date": "2026-10-21T00:00:00.000Z",
-      "justification": "for exclusion?",
-      "change_jira_id": "DTSPO-PCS",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nDTSPO-PCS\n\n### Justification for exclusion?\n\nPCS needs Jenkins in PTL, Preview for PR builds, and AAT for deployment checks to get builds out this evening. Keep these environments running past 11pm overnight so PCS builds and deployment checks can continue.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n21-10-2026\n\n### Skip shutdown end date\n\n21-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n21-10-2026\n\n",
-      "cost": "£406.62"
-    },
-    {
-      "id": 1557,
-      "title": "Auto shutdown exemption request: PCS live deployment (AAT, Preview, PTL) 20 Oct",
-      "status": "auto-approved",
-      "created_at": "2026-10-20T18:25:21.000Z",
-      "updated_at": "2026-10-20T18:26:15.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1557",
-      "user": "banderous",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "PCS",
-      "environment": "AAT / Staging, Preview / Dev, PTL",
-      "start_date": "2026-10-20T00:00:00.000Z",
-      "end_date": "2026-10-20T00:00:00.000Z",
-      "justification": "for exclusion?",
-      "change_jira_id": "DTSPO-PCS",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nDTSPO-PCS\n\n### Justification for exclusion?\n\nPCS production release this evening requires PTL for Jenkins and AAT for deployment checks. Preview is also required to allow any release fixes to pass PR checks. Please postpone tonight's shutdown until 23:00 BST; no overnight exemption is required.\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPCS\n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n20-10-2026\n\n### Skip shutdown end date\n\n20-10-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n20-10-2026\n",
-      "cost": "£367.39"
-    },
-    {
-      "id": 1556,
-      "title": "Request for keep the environment Open during shutdown period for civil draft store migration",
-      "status": "auto-approved",
-      "created_at": "2026-10-20T15:58:04.000Z",
-      "updated_at": "2026-10-20T15:58:54.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1556",
-      "user": "vijaykanth6",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "CUI",
-      "environment": "Test / Perftest",
-      "start_date": "2026-10-20T00:00:00.000Z",
-      "end_date": "2026-10-21T00:00:00.000Z",
-      "justification": "for exclusion?",
-      "change_jira_id": "DTSCCI-6741",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nDTSCCI-6741\n\n### Justification for exclusion?\n\nneed to run civil draft migration performance test\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nCUI\n\n### Environment\n\nTest / Perftest\n\n### Do you require a Bastion host to be powered on?\n\n- [x] Bastion host required?\n\n### Skip shutdown start date\n\n20-10-2026\n\n### Skip shutdown end date\n\n21-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n21-10-2026",
-      "cost": "£238.57"
     }
   ]
 }
