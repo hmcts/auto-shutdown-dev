@@ -1,7 +1,95 @@
 {
-  "last_updated": "2026-12-23T06:02:55.454Z",
+  "last_updated": "2026-12-24T06:02:58.957Z",
   "total_issues": 50,
   "data": [
+    {
+      "id": 1630,
+      "title": "Opal Christmas cover environments",
+      "status": "auto-approved",
+      "created_at": "2026-12-23T14:19:10.000Z",
+      "updated_at": "2026-12-23T14:20:12.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1630",
+      "user": "marcmollins",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "Cross-Cutting",
+      "team_name": "Opal",
+      "environment": "PTL, AAT / Staging, ITHC, Preview / Dev",
+      "start_date": "2026-12-29T00:00:00.000Z",
+      "end_date": "2026-12-31T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nN/A\n\n### Justification for exclusion?\n\nworking during christmas period\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nOpal\n\n### Environment\n\nPTL, AAT / Staging, ITHC, Preview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n29-12-2026\n\n### Skip shutdown end date\n\n31-12-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n31-12-2026",
+      "cost": "£198.97"
+    },
+    {
+      "id": 1629,
+      "title": "Skip auto-shutdown of dev/preview environment",
+      "status": "auto-approved",
+      "created_at": "2026-12-23T10:05:55.000Z",
+      "updated_at": "2026-12-23T10:06:44.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1629",
+      "user": "oliver-scott",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "Cross-Cutting",
+      "team_name": "PRE",
+      "environment": "Preview / Dev",
+      "start_date": "2026-12-24T00:00:00.000Z",
+      "end_date": "2027-01-04T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "S28-5309",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nS28-5309\n\n### Justification for exclusion?\n\nThe preview/dev environment is used by our team for development and testing, and our developers are working through the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nPRE\n\n### Environment\n\nPreview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n24-12-2026\n\n### Skip shutdown end date\n\n04-01-2027\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n04-01-2027",
+      "cost": "£411.64"
+    },
+    {
+      "id": 1628,
+      "title": "Skip auto-shutdown of staging environment",
+      "status": "auto-approved",
+      "created_at": "2026-12-23T10:04:46.000Z",
+      "updated_at": "2026-12-23T10:05:37.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1628",
+      "user": "oliver-scott",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "Cross-Cutting",
+      "team_name": "PRE",
+      "environment": "AAT / Staging",
+      "start_date": "2026-12-24T00:00:00.000Z",
+      "end_date": "2027-01-04T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "S28-5309",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nS28-5309\n\n### Justification for exclusion?\n\nThe staging environment is used by our team for development and testing, and our developers are working through the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nPRE\n\n### Environment\n\nAAT / Staging\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n24-12-2026\n\n### Skip shutdown end date\n\n04-01-2027\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n04-01-2027",
+      "cost": "£717.61"
+    },
+    {
+      "id": 1627,
+      "title": "Skip auto-shutdown of demo environment",
+      "status": "auto-approved",
+      "created_at": "2026-12-23T10:01:34.000Z",
+      "updated_at": "2026-12-23T10:02:28.000Z",
+      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1627",
+      "user": "oliver-scott",
+      "labels": [
+        "auto-approved"
+      ],
+      "business_area": "Cross-Cutting",
+      "team_name": "PRE",
+      "environment": "Demo",
+      "start_date": "2026-12-24T00:00:00.000Z",
+      "end_date": "2027-01-04T00:00:00.000Z",
+      "justification": "for exclusion?",
+      "change_jira_id": "S28-5309",
+      "stay_on_late": "",
+      "body": "### Change or Jira reference\n\nS28-5309\n\n### Justification for exclusion?\n\nThe demo environment is used by the end users of PRE for training. They have requested it be kept on during the change freeze period. It is a huge burden to our development team to have to turn it on manually every morning\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nPRE\n\n### Environment\n\nDemo\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n24-12-2026\n\n### Skip shutdown end date\n\n04-01-2027\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n04-01-2027",
+      "cost": "£785.54"
+    },
     {
       "id": 1626,
       "title": "Skip shutdown of DARTS lower envs",
@@ -1022,97 +1110,6 @@
       "stay_on_late": "",
       "body": "### Change or Jira reference\n\n230223\n\n### Justification for exclusion?\n\nPostgres Upgrade\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nTax Tribunal \n\n### Environment\n\nAAT / Staging, Preview / Dev, PTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n27-10-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n27-11-2026",
       "cost": "£430.95"
-    },
-    {
-      "id": 1571,
-      "title": "PR-1570",
-      "status": "auto-approved",
-      "created_at": "2026-10-27T09:51:44.000Z",
-      "updated_at": "2026-10-27T10:03:20.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1571",
-      "user": "hmcts-platform-operations",
-      "labels": [
-        "auto-approved",
-        "pull-request"
-      ],
-      "business_area": "CFT",
-      "team_name": "PlatOps",
-      "environment": "AAT / Staging",
-      "start_date": "2026-11-26T00:00:00.000Z",
-      "end_date": "2026-11-27T00:00:00.000Z",
-      "justification": "for exclusion?",
-      "change_jira_id": "PR-1570",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nPR-1570\n\n### Justification for exclusion?\n\nDevelopment\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPlatOps\n\n### Environment\n\nAAT / Staging\n\n### Skip shutdown start date\n\n26-11-2026\n\n### Skip shutdown end date\n\n27-11-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n",
-      "cost": "£235.01"
-    },
-    {
-      "id": 1569,
-      "title": "Skip preview auto-shutdown",
-      "status": "auto-approved",
-      "created_at": "2026-10-26T16:11:54.000Z",
-      "updated_at": "2026-10-26T16:12:40.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1569",
-      "user": "gokul-sol",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "CFT",
-      "team_name": "SSCS",
-      "environment": "Preview / Dev",
-      "start_date": "2026-10-26T00:00:00.000Z",
-      "end_date": null,
-      "justification": "for exclusion?",
-      "change_jira_id": "https://hmcts.atlassian.net/browse/SSCSCI-2801",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nhttps://hmcts.atlassian.net/browse/SSCSCI-2801\n\n### Justification for exclusion?\n\nWe need to retain test data on preview for testing tomorrow\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nSSCS\n\n### Environment\n\nPreview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n26-10-2026\n\n### Skip shutdown end date\n\n_No response_\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n27-10-2026",
-      "cost": "£221.37"
-    },
-    {
-      "id": 1568,
-      "title": "P1 - see Thomas",
-      "status": "auto-approved",
-      "created_at": "2026-10-23T18:56:06.000Z",
-      "updated_at": "2026-10-23T18:56:56.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1568",
-      "user": "thomast1906",
-      "labels": [
-        "auto-approved"
-      ],
-      "business_area": "Cross-Cutting",
-      "team_name": "P1 - see thomas",
-      "environment": "Preview / Dev",
-      "start_date": "2026-10-23T00:00:00.000Z",
-      "end_date": "2026-10-25T00:00:00.000Z",
-      "justification": "for exclusion?",
-      "change_jira_id": "P1 - see Thomas",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nP1 - see Thomas\n\n### Justification for exclusion?\n\nP1 - see Thomas\n\n### Business area\n\nCross-Cutting\n\n### Team/Application Name\n\nP1 - see thomas\n\n### Environment\n\nPreview / Dev\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n23-10-2026\n\n### Skip shutdown end date\n\n25-10-2026\n\n### Do you need this exclusion past 11pm?\n\nYes\n\n### Review date\n\n26-10-2026",
-      "cost": "£141.46"
-    },
-    {
-      "id": 1567,
-      "title": "No auto shutdown for PTL envs",
-      "status": "pending",
-      "created_at": "2026-10-23T18:55:50.000Z",
-      "updated_at": "2026-11-08T17:05:38.000Z",
-      "html_url": "https://github.com/hmcts/auto-shutdown/issues/1567",
-      "user": "adusumillipraveen",
-      "labels": [
-        "Processing",
-        "Error in form",
-        "Stale"
-      ],
-      "business_area": "CFT",
-      "team_name": "Platops",
-      "environment": "PTL",
-      "start_date": "2026-10-23T00:00:00.000Z",
-      "end_date": "2026-10-26T00:00:00.000Z",
-      "justification": "for exclusion?",
-      "change_jira_id": "NA",
-      "stay_on_late": "",
-      "body": "### Change or Jira reference\n\nNA\n\n### Justification for exclusion?\n\nTeams to work\n\n### Business area\n\nCFT\n\n### Team/Application Name\n\nPlatops\n\n### Environment\n\nPTL\n\n### Do you require a Bastion host to be powered on?\n\n- [ ] Bastion host required?\n\n### Skip shutdown start date\n\n23-10-2026\n\n### Skip shutdown end date\n\n26-10-2026\n\n### Do you need this exclusion past 11pm?\n\nNo\n\n### Review date\n\n26-10-2026",
-      "cost": null
     }
   ]
 }
